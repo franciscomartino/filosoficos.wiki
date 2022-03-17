@@ -8,8 +8,6 @@ Somos el grupo "Filosóficos" cuyos integrantes son:
 - David Romero (da.romeroa@uniandes.edu.co)
 - Edgar García (es.garciam1@uniandes.edu.co)
 
-[Página web](https://datastudio.google.com/reporting/6e3f0b24-5e0d-4b4b-a112-2ced1939ffbd)
-
 ```python
 # Primero importamos las librerías necesarias de Python que nos ayudarán al modelado
 
